@@ -11,7 +11,7 @@
   "dependencies": {
     "@coinbase/agentkit": "^0.4.0",
     "@modelcontextprotocol/sdk": "^1.10.2",
-    "express": "^4.21.2",
+    "express": "^4.22.2",
     "viem": "^2.21.54",
     "cors": "^2.8.5"
   }
